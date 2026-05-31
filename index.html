@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Data Entry System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Student Data Entry System</h1>
+
+<div class="form">
+    <input type="text" id="name" placeholder="Student Name">
+
+    <input type="number" id="roll" placeholder="Roll Number">
+
+    <input type="text" id="branch" placeholder="Branch">
+
+    <button onclick="addStudent()">
+        Add Student
+    </button>
+</div>
+
+<div class="search">
+    <input type="text" id="search" placeholder="Search by Roll">
+
+    <button onclick="searchStudent()">
+        Search
+    </button>
+
+    <button onclick="sortStudents()">
+        Sort
+    </button>
+</div>
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Roll</th>
+            <th>Branch</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody id="tableBody">
+
+    </tbody>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
